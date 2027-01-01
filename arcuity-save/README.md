@@ -15,6 +15,8 @@ Performs a complete save operation:
 5. **GPG-signed commit** - Signs commit with key 17A16D5C0BF3D268
 6. **Pushes to remote** - Pushes to the current branch
 
+Only fixed git commands are pre-approved. Claude Code asks you to confirm the rollback tag, the commit, and any README.md or CODEMAP.md it creates, so check those commands before approving them.
+
 ## Usage
 
 ```

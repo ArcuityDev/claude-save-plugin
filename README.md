@@ -40,6 +40,8 @@ curl -sL https://raw.githubusercontent.com/ArcuityDev/claude-save-plugin/main/ar
 5. **GPG-signed commit** - Signs with key `17A16D5C0BF3D268`
 6. **Pushes to remote** - Pushes current branch
 
+Only fixed git commands are pre-approved. Claude Code asks you to confirm the rollback tag, the commit, and any README.md or CODEMAP.md it creates.
+
 ## Rollback
 
 After running `/save`, rollback to previous state:
